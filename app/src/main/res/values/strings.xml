@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gif Slideshow Wallpaper</string>
+    <string name="wallpaper_description">GIF Slideshow Wallpaper</string>
+    <string name="select_gifs">Select GIFs</string>
+    <string name="manage_selected_gifs">Manage Selected GIFs</string>
+    <string name="slideshow_interval_label">Slideshow Interval (seconds)</string>
+    <string name="shuffle_gifs">Shuffle GIFs</string>
+    <string name="set_wallpaper">Set Slideshow as Wallpaper</string>
+    <string name="add_more_gifs">Add More GIFs</string>
+    <string name="gif_selected">GIFs Selected</string>
+    <string name="no_gifs_selected">Select GIFs first!</string>
+    <string name="delete_gif">Delete</string>
+    <string name="preview">Preview</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+</resources>
